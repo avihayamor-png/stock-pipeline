@@ -246,6 +246,19 @@
       "sentiment": "Mixed",
       "priority": "high",
       "summary": "ASPI (ASP Isotopes) jumped 51.9% to $2.43 today while SPY was flat (-0.03%), so the move is entirely stock-specific. It follows a 123% five-day surge and comes after a 7% drop on Dec 2, a prior 46% one-month slide, and a roughly 20% gain on Dec 1. No catalyst is visible: the 14-day news search turns up only Dec 1 items (executive and director pay-for-stock arrangement, and a new CEO/CFO at its Renergen subsidiary) plus generic market-mover lists, and no earnings fall in the next 45 days. The move looks like a speculative, momentum-driven spike rather than a fundamental change."
+    },
+    {
+      "date": "2026-12-04",
+      "price": {
+        "ticker": "ASPI",
+        "price": 2.35,
+        "change_1d_pct": -3.7,
+        "change_5d_pct": 63.99,
+        "change_1m_pct": 22.77
+      },
+      "sentiment": "Mixed",
+      "priority": "medium",
+      "summary": "ASPI (ASP Isotopes) fell 3.7% to $2.35 today while SPY dropped 1.6%, so roughly 2 points of the move is stock-specific, below the 5% alert threshold. The stock is extremely volatile: up 64% over 5 days and 23% over one month after a 52% jump on Dec 3, following a 20% gain on Dec 1 and a 7% drop on Dec 2. Today's news is company-specific and fundamental: the first commercial-sized batch of enriched Silicon-28 is complete and expected to ship to a U.S. research lab within 48 hours, with two more batches expected over the next 12 weeks. No earnings are scheduled in the next 45 days."
     }
   ],
   "OUST": [
@@ -495,6 +508,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "OUST closed at $33.29, up 0.76% today versus SPY down 0.03%, so the day's move is not stock-specific and is well inside the alert threshold. The stock is up 33% over five days and 15% over one month after a volatile stretch of large swings (including +11.9% on Dec 2 and +9.6% on Nov 27), but news over the last 7 days shows no company catalyst beyond a product integration announced by Exyn Technologies (a partner using Ouster's REV8 lidar) and analyst commentary questioning valuation (Hold rating at 6.55x forward sales, \"fully valued after 381% run,\" and concerns about sales weakness and camera substitution). Fundamentals cited in prior notes are unchanged (Q3 revenue $59.3M, +50% YoY; Q4 guide $61-64M; about $421M cash), and no earnings fall in the next 45 days."
+    },
+    {
+      "date": "2026-12-04",
+      "price": {
+        "ticker": "OUST",
+        "price": 31.77,
+        "change_1d_pct": -6.86,
+        "change_5d_pct": 12.54,
+        "change_1m_pct": -5.28
+      },
+      "sentiment": "Mixed",
+      "priority": "high",
+      "summary": "OUST fell 6.86% to $31.77 today while SPY dropped 1.59%, so roughly 5.3 points is stock-specific, above the 5% alert threshold. The 3-day news search shows no company-specific catalyst: the only items are the Exyn Technologies integration of Ouster's REV8 lidar (announced Dec 2), a Yahoo note that the stock is down 0.8% since its last earnings report, and an earnings-beat commentary piece. The move follows a sharp rally (+12.5% over 5 days, +33% over the 5 days through Dec 3), so it looks like a pullback after a momentum run rather than a fundamental change. Earnings are not scheduled within 45 days."
     }
   ],
   "LAES": [
@@ -744,6 +770,19 @@
       "sentiment": "Neutral",
       "priority": "high",
       "summary": "LAES (SEALSQ) closed at $3.01, up 35.6% today versus SPY at -0.03%, so roughly 35 points are stock-specific. It is up about 209% over 5 days and 120% over one month after a deep slide in November. Coverage attributes today's move to the Paris dual listing and the QS7001 post-quantum evaluation-kit rollout, plus a quantum-sector rally (ARQQ and IONQ also up premarket); none of these items includes financial terms or disclosed volume orders, and Benzinga flags RSI near 80 (overbought). No earnings are scheduled in the next 45 days."
+    },
+    {
+      "date": "2026-12-04",
+      "price": {
+        "ticker": "LAES",
+        "price": 3.43,
+        "change_1d_pct": -2.69,
+        "change_5d_pct": 150.73,
+        "change_1m_pct": 140.21
+      },
+      "sentiment": "Neutral",
+      "priority": "medium",
+      "summary": "LAES (SEALSQ) closed at $3.43, down 2.7% today versus SPY at -1.6%, so the move is roughly 1 point relative to the market and not a stock-specific shock. The stock is still extremely extended: +151% over 5 days and +140% over 1 month after a sharp November slide. Recent rallies have been attributed to sector momentum and routine company items (Paris listing, QS7001 evaluation kit, satellite and post-quantum collaborations) with no disclosed financial terms or volume orders, and no earnings are scheduled in the next 45 days."
     }
   ],
   "TGEN": [
@@ -993,6 +1032,19 @@
       "sentiment": "Mixed",
       "priority": "high",
       "summary": "TGEN (Tecogen) jumped 33.5% to $2.67 today while SPY was flat (-0.03%), a clearly stock-specific move. The only news found is a Benzinga intraday report of a 37% gain to $2.74 on a market cap of about $60M, with no company announcement, contract, or earnings catalyst identified. The most recent analyst action (Yahoo, Nov 28) cut fair value from $7.50 to $6.17 and set targets of $3.50-$5.00 on delayed project timing, so the backdrop is still negative and the stock trades above those targets."
+    },
+    {
+      "date": "2026-12-04",
+      "price": {
+        "ticker": "TGEN",
+        "price": 2.32,
+        "change_1d_pct": -10.41,
+        "change_5d_pct": 21.48,
+        "change_1m_pct": 35.69
+      },
+      "sentiment": "Mixed",
+      "priority": "high",
+      "summary": "TGEN (Tecogen) fell 10.4% to $2.32 today while SPY dropped 1.6%, so about 9 points of the move is stock-specific. It gives back part of Wednesday's 33.5% spike to $2.67, which was also unexplained by company news. No company announcement, contract, or earnings catalyst appears in the last 14 days; the only analyst item (Nov 28) cut fair value to $6.17 and set targets of $3.50-$5.00 on delayed project timing, a negative backdrop, and the stock still trades above those targets."
     }
   ],
   "ETH-USD": [
@@ -1242,6 +1294,19 @@
       "sentiment": "Bearish",
       "priority": "medium",
       "summary": "ETH-USD closed at $1,567.50, down 4.71% today while SPY was flat (-0.03%), so the move is stock-specific and just under the ~5% alert threshold. The news check found no clear catalyst; the closest item is a Dec 2 Cointelegraph report on THORChain reopening ETH swaps after the Bybit hack, where hackers moved stolen funds, but nothing in the results ties that to today's drop. The price is down 31% over one month, and the prior Bearish sentiment is unchanged."
+    },
+    {
+      "date": "2026-12-04",
+      "price": {
+        "ticker": "ETH-USD",
+        "price": 1534.88,
+        "change_1d_pct": -4.72,
+        "change_5d_pct": -7.24,
+        "change_1m_pct": -36.64
+      },
+      "sentiment": "Bearish",
+      "priority": "medium",
+      "summary": "ETH-USD closed at $1,534.88, down 4.72% today while SPY fell 1.56%, so about 3 points of underperformance and a mostly stock-specific move, but just under the ~5% alert threshold. Today's headlines include CoinDesk's report that Ethereum is shelving the centerpiece of its 2027 upgrade to put quantum security first (the item has no summary, so the market impact is unclear), plus BlackRock's L2 fee-sharing comments and a post-quantum validator test starting Tuesday. The one-month trend is still steep at -36.6% (per the price tool; history shows -31% as of Dec 3), driven by earlier ETF outflows, treasury selling, and Bybit/Binance hack-related fund movements."
     }
   ],
   "MSFT": [
@@ -1491,6 +1556,19 @@
       "sentiment": "Neutral",
       "priority": "medium",
       "summary": "MSFT closed at $476.54, up 0.23% today versus SPY's -0.03%, so no meaningful stock-specific move today. It remains in a multi-day downtrend: -3.95% over five days and -8.36% over one month, against SPY's +2.79% and -2.05%, so the underperformance is stock-specific. Today's news scan turned up no MSFT-specific catalyst; the headlines are about post-quantum encryption, the NSA warning, cybersecurity names and Bitcoin, and no earnings are scheduled in the next 45 days."
+    },
+    {
+      "date": "2026-12-04",
+      "price": {
+        "ticker": "MSFT",
+        "price": 449.03,
+        "change_1d_pct": -3.87,
+        "change_5d_pct": -8.89,
+        "change_1m_pct": -19.05
+      },
+      "sentiment": "Bearish",
+      "priority": "high",
+      "summary": "MSFT closed at $449.03, down 3.87% today versus SPY's -1.59%, so roughly 2.3 points of the drop is stock-specific. Today's headlines point to an OpenAI growth-slowdown report that hit tech broadly and pushed Oracle down about 8%; MSFT is not named directly, but its OpenAI exposure makes that a plausible driver. No earnings are scheduled in the next 45 days. Note: the price tool's 5-day (-8.9%) and 1-month (-19.1%) changes do not match the -3.95% and -8.36% in my 12/03 report, so treat the trend figures with caution until reconciled."
     }
   ]
 }
