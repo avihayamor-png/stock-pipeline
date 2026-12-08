@@ -264,14 +264,14 @@
       "date": "2026-12-08",
       "price": {
         "ticker": "ASPI",
-        "price": 2.34,
-        "change_1d_pct": -3.9,
-        "change_5d_pct": 63.64,
-        "change_1m_pct": 9.35
+        "price": 2.85,
+        "change_1d_pct": 14.92,
+        "change_5d_pct": 78.12,
+        "change_1m_pct": 33.18
       },
       "sentiment": "Mixed",
-      "priority": "medium",
-      "summary": "ASPI closed at $2.34, down 3.9% today versus a 1.5% drop in SPY, so about 2.4 points of the move is stock-specific and below the 5% alert threshold. The stock is extremely volatile: up 64% over five days and 9% over one month, after a 52% jump on Dec 3 that had no clear catalyst. The company-specific news is fundamental: its first commercial-sized batch of enriched Silicon-28 is complete and is expected to ship to a U.S. research lab within 48 hours, with two more batches due over the next 12 weeks. No earnings fall in the next 45 days."
+      "priority": "high",
+      "summary": "ASPI's latest quote is $2.85, up 14.9% today while SPY is up 0.45%, so roughly 14.5 points of the move is stock-specific. Neither the 3-day news search nor the earnings lookup found a catalyst (no earnings in the next 45 days). The data conflicts with my Dec 8 history entry ($2.34, -3.9%, with SPY down 1.5%), and the SPY figures conflict too, so the feed should be checked before relying on today's numbers. The stock is extremely volatile: up 78% over 5 days and 33% over 1 month."
     }
   ],
   "OUST": [
@@ -539,14 +539,14 @@
       "date": "2026-12-08",
       "price": {
         "ticker": "OUST",
-        "price": 31.49,
-        "change_1d_pct": -7.68,
-        "change_5d_pct": 11.55,
-        "change_1m_pct": -18.36
+        "price": 28.94,
+        "change_1d_pct": -2.36,
+        "change_5d_pct": -12.41,
+        "change_1m_pct": -24.97
       },
       "sentiment": "Mixed",
-      "priority": "high",
-      "summary": "OUST fell 7.7% to $31.49 today while SPY fell 1.5%, so roughly 6 points of the drop is stock-specific, above the 5% alert threshold. A 14-day news search finds no company-specific catalyst; the latest items are the Dec 2 Exyn Technologies integration of Ouster's REV8 lidar, a Dec 3 Yahoo note that the stock is down 0.8% since its last earnings report, and older analyst commentary on valuation (Hold at 6.55x forward sales, \"fully valued after 381% run,\" camera-substitution and sales-weakness risks). The drop follows a sharp rally (+12.5% over 5 days, about +33% over the 5 days through Dec 3), so it looks like a pullback after momentum rather than a fundamental change; the stock remains well below its Nov 11 close of $39.56."
+      "priority": "medium",
+      "summary": "OUST is at $28.94, down 2.4% today while SPY is up 0.45% and QQQ up 0.86%, so the move is roughly 3 points weaker than the market and below the 5% alert threshold. The stock has round-tripped from its Nov 11 close of $39.56 and is down about 25% over one month, after large swings in both directions. News over the last 3 days has no company-specific catalyst: today's item is a Stereolabs (an Ouster company) ZED R rugged camera launch, and the Dec 7 SeekingAlpha bull case cites Rev8 backlog and 2027 revenue estimates of $350-400M. The data conflicts: my history entry for today records OUST at $31.49 (-7.7%) and SPY at -1.5%, which does not match the live quotes, so the live quote is used here and the discrepancy should be checked."
     }
   ],
   "LAES": [
@@ -814,14 +814,14 @@
       "date": "2026-12-08",
       "price": {
         "ticker": "LAES",
-        "price": 3.37,
-        "change_1d_pct": -4.53,
-        "change_5d_pct": 145.99,
-        "change_1m_pct": 132.41
+        "price": 2.93,
+        "change_1d_pct": -21.24,
+        "change_5d_pct": 31.98,
+        "change_1m_pct": 102.07
       },
-      "sentiment": "Neutral",
-      "priority": "medium",
-      "summary": "LAES (SEALSQ) closed at $3.37, down 4.5% today versus SPY at -1.5%, so roughly 3 points of the move is stock-specific, which is below the 5% threshold. The stock is still extremely extended after a rally of +146% over 5 days and +132% over one month, following a steep November slide. Company news over the last 3 days is routine (WISeQey/SEALCOIN post-quantum and Hedera collaboration announcements dated Dec 7) with no disclosed financial terms or volume orders, and no earnings are scheduled in the next 45 days."
+      "sentiment": "Bearish",
+      "priority": "high",
+      "summary": "LAES (SEALSQ) fell 21.2% today to $2.93 while SPY rose 0.45%, so about 22 points look stock-specific. The timing lines up with a short-seller report from Fugazi Research dated Dec 7, titled \"LAES: A Quantum Mirage and Retail Massacre,\" which questions the company's finances and stock sales; Benzinga noted shares were still rising on Monday before the report was widely picked up. The stock had run up sharply (+146% over 5 days, +102% over 1 month) on routine news and sector momentum with no disclosed financial terms, so the reversal likely reflects the report plus unwinding of an extended rally, though I could not confirm the direct causal link from the tools. No earnings are scheduled in the next 45 days."
     }
   ],
   "TGEN": [
@@ -1089,14 +1089,14 @@
       "date": "2026-12-08",
       "price": {
         "ticker": "TGEN",
-        "price": 2.36,
-        "change_1d_pct": -8.88,
-        "change_5d_pct": 23.56,
-        "change_1m_pct": 33.33
+        "price": 2.06,
+        "change_1d_pct": -2.37,
+        "change_5d_pct": 3.0,
+        "change_1m_pct": 16.38
       },
       "sentiment": "Mixed",
-      "priority": "high",
-      "summary": "TGEN (Tecogen) fell 8.9% to $2.36 today while SPY dropped 1.5%, so roughly 7 points of the move is stock-specific. No company announcement, contract, or earnings news in the last 14 days explains the move, and no earnings are scheduled in the next 45 days. The stock is still very volatile: it spiked 33.5% on Dec 3 with no identified catalyst, then gave back about 10% on Dec 4, and it is up 23.6% over five days, though the Nov 28 analyst cut (fair value to $6.17, targets $3.50-$5.00 on delayed project timing) remains a negative backdrop."
+      "priority": "medium",
+      "summary": "TGEN (Tecogen) is at $2.06, down 2.37% today while SPY is up 0.45%, so about 2.8 points of the move is stock-specific, below the 5% alert threshold. No company announcement, contract, or earnings news in the last 14 days explains it, and no earnings are scheduled in the next 45 days. The stock is up 3.0% over 5 days and 16.4% over 1 month, but it is extremely volatile: it jumped 33.5% on Dec 3 on no identified catalyst and has swung sharply since, while the Nov 28 analyst cut (fair value to $6.17, targets $3.50-$5.00 on delayed project timing) remains a negative backdrop."
     }
   ],
   "ETH-USD": [
@@ -1364,14 +1364,14 @@
       "date": "2026-12-08",
       "price": {
         "ticker": "ETH-USD",
-        "price": 1431.87,
-        "change_1d_pct": 0.04,
-        "change_5d_pct": -12.96,
-        "change_1m_pct": -32.49
+        "price": 1433.32,
+        "change_1d_pct": -0.61,
+        "change_5d_pct": -11.03,
+        "change_1m_pct": -32.42
       },
       "sentiment": "Bearish",
       "priority": "medium",
-      "summary": "ETH-USD closed at $1,431.87, flat today (+0.04%) while SPY fell 1.5%, so today's move was not stock-specific and not near the 5% alert threshold. The multi-day trend is the concern: the price tool shows -13% over 5 days and -32.5% over one month, with the stock down from about $1,666 on Dec 2 to $1,432. Recent news is mixed. Standard Chartered argues ETH could gain on the ETH/BTC ratio as quantum fears hit Bitcoin, while the Ethereum Foundation's quantum-security warnings (BN254 and Tornado Cash cryptography) and the shelving of the 2027 upgrade centerpiece add uncertainty. Earlier drivers (ETF outflows, treasury selling, Bybit/Binance hack fund movements) are still unresolved."
+      "summary": "ETH-USD closed at $1,431.87, roughly flat on the day (price tool shows -0.61%; the history log shows +0.04%), while SPY moved in the opposite direction on the day (sources conflict on the size). Today's move is not stock-specific and well under the 5% threshold. The concern is the multi-day slide: about -11% to -13% over 5 days and -32% over one month, down from about $1,666 on Dec 2. Recent news centers on the Ethereum Foundation's quantum and cryptography warnings (BN254, Tornado Cash), with Tornado Cash outflows of $44M, and a Qivalis euro stablecoin rollout on Ethereum. Earlier drivers (ETF outflows, treasury selling, Bybit/Binance hack fund movements) remain unresolved."
     }
   ],
   "MSFT": [
@@ -1639,14 +1639,14 @@
       "date": "2026-12-08",
       "price": {
         "ticker": "MSFT",
-        "price": 450.0,
-        "change_1d_pct": -3.66,
-        "change_5d_pct": -8.69,
-        "change_1m_pct": -17.3
+        "price": 476.88,
+        "change_1d_pct": 3.99,
+        "change_5d_pct": 0.3,
+        "change_1m_pct": -12.36
       },
-      "sentiment": "Bearish",
+      "sentiment": "Mixed",
       "priority": "medium",
-      "summary": "MSFT closed at $450.00, down 3.66% today versus SPY's -1.50%, so roughly 2.2 points of the move is stock-specific and the rest is market-wide. No company-specific catalyst appears in the last 5 days of headlines; the most relevant items are sector pieces saying the AI trade is being sorted by who can fund it, with Oracle, CoreWeave and neoclouds selling off while Microsoft, Amazon, Google and Meta \"held up.\" The price feed is internally inconsistent with my prior report: the 12/04 report had a close of $449.03, and today's $450.00 with a -3.66% change implies a prior close near $467, so the day-over-day figures and the 5-day (-8.7%) and 1-month (-17.3%) trends need reconciliation before being relied on. Sentiment remains Bearish, consistent with the 12/04 report."
+      "summary": "MSFT closed at $476.88, up 3.99% today versus SPY's +0.45%, so roughly 3.5 points of the move is stock-specific. Headlines attribute the move to a broad tech rebound after a two-day AI-related sell-off, with no MSFT-specific catalyst found; the stock still sits about 12% lower over one month. The price feed conflicts with my 12/08 report (which logged a $450.00 close and -3.66% move), so the prior-day baseline and the 5-day and 1-month trend figures need reconciliation before being relied on."
     }
   ]
 }
