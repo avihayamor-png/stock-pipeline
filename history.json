@@ -311,6 +311,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "ASPI (ASP Isotopes) fell 4.3% to $2.68 today while SPY rose 0.25%, so roughly 4.5 points of the move is stock-specific. No news in the last 3 days and no earnings in the next 45 days, so there is no visible catalyst for the pullback. The stock remains extremely volatile after a run of +14.5% over 5 days and +43% over 1 month, with the Dec 4 first commercial-sized enriched Silicon-28 batch the last fundamental headline. Earlier history entries for Dec 8 and Dec 10 contain conflicting or duplicated quotes, so the feed should be spot-checked."
+    },
+    {
+      "date": "2026-12-15",
+      "price": {
+        "ticker": "ASPI",
+        "price": 2.66,
+        "change_1d_pct": -0.75,
+        "change_5d_pct": 7.26,
+        "change_1m_pct": 72.73
+      },
+      "sentiment": "Mixed",
+      "priority": "medium",
+      "summary": "ASPI (ASP Isotopes) closed at $2.66, down 0.75% today, while SPY fell 1.11%, so the move is in line with the market and not stock-specific. The stock is still up 73% over one month and 7% over five days, following the Dec 4 announcement of the first commercial-sized enriched Silicon-28 batch. No earnings are scheduled in the next 45 days."
     }
   ],
   "OUST": [
@@ -625,6 +638,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "OUST closed at $27.84, up 0.58% today versus SPY +0.25%, so today's move is not stock-specific. The stock is still in a sharp multi-day slide: down 11.6% over 5 days and 23.9% over one month, giving back the early-December rally (from $39.56 on Nov 11). Recent news (last 3 days) is only USDOT/University of Michigan grant coverage around Ouster's BlueCity lidar and general valuation debate, with no company-specific catalyst to explain the drawdown; fundamentals cited earlier (Q3 revenue +50% YoY, Q4 guide $61-64M, ~$421M cash) are unchanged and no earnings fall within the next 45 days."
+    },
+    {
+      "date": "2026-12-15",
+      "price": {
+        "ticker": "OUST",
+        "price": 25.73,
+        "change_1d_pct": -7.58,
+        "change_5d_pct": -13.19,
+        "change_1m_pct": -17.61
+      },
+      "sentiment": "Mixed",
+      "priority": "high",
+      "summary": "OUST closed at $25.73, down 7.6% today versus SPY's 1.1% decline, so roughly 6.5 points is stock-specific and above the 5% alert threshold. A 5-day search found no company-specific catalyst: the news is USDOT/University of Michigan BlueCity grant coverage, a Yahoo bull/bear valuation piece, and general commentary. The stock is in a sustained slide (-13% over 5 days, -18% over 1 month, about -35% from the Nov 11 close of $39.56), which looks like a give-back of the early-December rally plus valuation concerns rather than a fresh fundamental event. No earnings are scheduled within 45 days."
     }
   ],
   "LAES": [
@@ -939,6 +965,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "LAES (SEALSQ) closed at $3.37, down 0.6% today versus SPY up 0.25%, so the move is essentially flat and not stock-specific. The stock is still highly volatile: up 155% over one month, but flat over five days after a 21% short-seller-driven drop on Dec 8 (Fugazi Research report questioning finances and stock sales) and a rebound on Dec 10-11 tied to a long-term Texas Instruments agreement and FY2026 revenue guidance of at least $28.5M (+56%) with initial FY2027 guidance of $45-55M. Coverage also noted Q4 revenue expectations narrowing to about $12M. No earnings are scheduled in the next 45 days."
+    },
+    {
+      "date": "2026-12-15",
+      "price": {
+        "ticker": "LAES",
+        "price": 3.97,
+        "change_1d_pct": 17.8,
+        "change_5d_pct": 6.72,
+        "change_1m_pct": 246.72
+      },
+      "sentiment": "Mixed",
+      "priority": "high",
+      "summary": "LAES (SEALSQ) rose 17.8% to $3.97 today while SPY fell 1.1%, so roughly 19 points look stock-specific. I found no company news explaining the move in the last 14 days; the latest items are a Dec 14 Yahoo piece on quantum security stocks and the Dec 10-11 Texas Instruments agreement and FY2026/FY2027 guidance. The stock is still extremely volatile: up about 247% over one month, following the Dec 8 short-seller report (Fugazi Research) that drove a 21% drop."
     }
   ],
   "TGEN": [
@@ -1253,6 +1292,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "TGEN (Tecogen) closed at $1.82, down 1.09% today while SPY rose 0.25%, so the stock-specific move is about -1.3%, well below the alert threshold. The stock is down 22.9% over five days and 18% over one month, continuing the slide from the Dec 3 spike to $2.67. No company announcement, earnings, or new analyst action appears in the last 14 days; the only catalyst on record is the Nov 28 fair value cut to $6.17 with targets of $3.50-$5.00 on delayed project timing, and the stock now trades below the low end of those targets."
+    },
+    {
+      "date": "2026-12-15",
+      "price": {
+        "ticker": "TGEN",
+        "price": 1.8,
+        "change_1d_pct": -1.1,
+        "change_5d_pct": -14.69,
+        "change_1m_pct": -9.55
+      },
+      "sentiment": "Mixed",
+      "priority": "medium",
+      "summary": "TGEN (Tecogen) closed at $1.80, down 1.1% today, in line with SPY's 1.1% decline, so there is no stock-specific move today. The stock has still slid about 14.7% over five days and 9.6% over one month, with the largest drop on Dec 11 (-8.9% vs. SPY -2.9%). No company news, earnings, or new analyst action appears in the record, and the Nov 28 analyst cut (fair value $6.17, targets $3.50-$5.00 on delayed project timing) remains the main negative backdrop; the stock now trades below the low end of those targets."
     }
   ],
   "ETH-USD": [
@@ -1567,6 +1619,19 @@
       "sentiment": "Bearish",
       "priority": "medium",
       "summary": "ETH-USD closed at $1,460.81, up 0.88% today versus SPY's +0.25%, so the move is in line with the market and not stock-specific. The bigger story is the trend: ETH is down 27.6% over one month, though up 2.1% over five days after bottoming near $1,433 on Dec 8. Earlier drivers (ETF outflows, treasury selling, Bybit/Binance hack fund movements) are unresolved, and recent headlines are mostly Ethereum Foundation quantum-security work with no clear price catalyst."
+    },
+    {
+      "date": "2026-12-15",
+      "price": {
+        "ticker": "ETH-USD",
+        "price": 1374.01,
+        "change_1d_pct": -0.68,
+        "change_5d_pct": -5.11,
+        "change_1m_pct": -25.14
+      },
+      "sentiment": "Bearish",
+      "priority": "medium",
+      "summary": "ETH-USD closed at $1,374.01, down 0.68% today while SPY fell 1.11%, so the day's move is in line with the market and not stock-specific. The bigger issue is the trend: ETH is down 5.1% over five days and 25.1% over one month, and it has fallen from about $1,666 on Dec 2 to $1,374, below the Dec 8 low of about $1,433. Earlier drivers (ETF outflows, treasury selling, Bybit/Binance hack-related fund movements) remain unresolved, and recent headlines are mostly Ethereum Foundation quantum-security work with no clear price catalyst."
     }
   ],
   "MSFT": [
@@ -1881,6 +1946,19 @@
       "sentiment": "Bearish",
       "priority": "medium",
       "summary": "MSFT closed at $439.91, down 0.38% today against SPY's +0.25%, so the day's move is small and not stock-specific. The bigger story is the multi-week slide: the stock is down 15.7% over one month versus SPY's -6.9%, about nine points of underperformance. My 12/11 report flagged a market-wide AI-fear selloff and rate worries, and the underperformance has not reversed. Earnings are not scheduled in the next 45 days."
+    },
+    {
+      "date": "2026-12-15",
+      "price": {
+        "ticker": "MSFT",
+        "price": 428.19,
+        "change_1d_pct": -2.66,
+        "change_5d_pct": -6.62,
+        "change_1m_pct": -17.18
+      },
+      "sentiment": "Bearish",
+      "priority": "medium",
+      "summary": "MSFT fell 2.66% to $428.19 today versus SPY's -1.11%, so roughly 1.5 points of the drop is stock-specific and the rest is market-wide AI/tech weakness. The stock is down 17.2% over one month and about 20% from its record high, with no earnings until January 26, 2027. Today's headlines add company-specific negatives: a Microsoft cloud outage that canceled 287 IndiGo flights (the second large outage in about a month), and Oracle confirming Microsoft wound down a large cloud contract."
     }
   ]
 }
