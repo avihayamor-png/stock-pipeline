@@ -376,6 +376,19 @@
       "sentiment": "Mixed",
       "priority": "high",
       "summary": "ASPI (ASP Isotopes) is up 11.1% today to $3.24 while SPY is up 0.5%, so roughly 10.6 points of the move is stock-specific. The only news in the past 14 days is a Dec 21 shareholder/analyst call transcript (10:00 AM ET, Executive Chairman & CEO Paul Elliot Mann) and a Dec 18 patent filing by subsidiary PET Labs Global for six provisional applications on radiotheranostic targets (TROP2, CD146, CD38). I could not see the call content, so I cannot tie the move to a specific disclosure. The stock is up 175% over one month and 22% over five days, and no earnings are scheduled in the next 45 days. Data caveat: today's 11.1% move implies a prior close near $2.92, but the Dec 18 history entry shows $2.78, so the quote feed should be spot-checked."
+    },
+    {
+      "date": "2026-12-22",
+      "price": {
+        "ticker": "ASPI",
+        "price": 2.86,
+        "change_1d_pct": -11.88,
+        "change_5d_pct": 3.44,
+        "change_1m_pct": 141.95
+      },
+      "sentiment": "Mixed",
+      "priority": "high",
+      "summary": "ASPI fell 11.9% to $2.86 today while SPY fell 0.6%, so about 11 points of the move is stock-specific. It reverses yesterday's 11.1% jump to $3.24, and the stock is still up about 142% over one month. The news feed (5 days) has no headline explaining today's drop: the Dec 21 Renergen Phase 1 well tie-in release, the Dec 21 shareholder/analyst call, and the Dec 18 PET Labs patent filings all predate it. Benzinga flagged ASPI on Dec 22 as overbought on RSI, which may be relevant but is not a cause. The price series also has inconsistencies (prior history entries conflict on some closes), so the quote should be verified."
     }
   ],
   "OUST": [
@@ -755,6 +768,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "OUST closed at $30.88, up 2.4% today versus SPY +0.5%, so about 2 points is stock-specific and well below the 5% alert threshold. The stock has rebounded about 20% over five days from the $25.73 low on Dec 15, but it remains roughly 22% below the Nov 11 close of $39.56. News is thin: a Dec 19 Yahoo piece on REV8 backlog building and margin questions as factory volume scales, with no company-specific catalyst for the rebound, and no earnings in the next 45 days."
+    },
+    {
+      "date": "2026-12-22",
+      "price": {
+        "ticker": "OUST",
+        "price": 29.65,
+        "change_1d_pct": -3.59,
+        "change_5d_pct": 16.25,
+        "change_1m_pct": 6.25
+      },
+      "sentiment": "Mixed",
+      "priority": "medium",
+      "summary": "OUST closed at $29.65, down 3.6% today versus SPY's 0.6% decline, so about 3 points is stock-specific and below the 5% alert threshold. The stock has rebounded about 16% over five days and 6% over one month after a steep slide from the Nov 11 close of $39.56, but it remains roughly 25% below that level. No company-specific catalyst appeared in the prior reports' news coverage (USDOT/University of Michigan BlueCity grant, Stereolabs ZED R launch, a Dec 19 piece on REV8 backlog and factory margin questions), and no earnings fall in the next 45 days."
     }
   ],
   "LAES": [
@@ -1134,6 +1160,19 @@
       "sentiment": "Bearish",
       "priority": "high",
       "summary": "LAES (SEALSQ) is at $3.02, down 7.36% today while SPY is up 0.49%, so the move is stock-specific. No news in the last 5 days explains a drop today: the headlines are bullish commentary (SeekingAlpha cash/returns piece, Texas Instruments partnership, FY2027 guidance of $45-55M), and the $150M offering priced at $3.00 on Dec 16 remains the main overhang. The price data does not reconcile: the last logged close was $2.84 on Dec 18, and a -7.36% move to $3.02 implies a prior close near $3.26, so the baseline is unverified."
+    },
+    {
+      "date": "2026-12-22",
+      "price": {
+        "ticker": "LAES",
+        "price": 2.67,
+        "change_1d_pct": -9.32,
+        "change_5d_pct": -33.21,
+        "change_1m_pct": 163.55
+      },
+      "sentiment": "Bearish",
+      "priority": "high",
+      "summary": "LAES (SEALSQ) fell 9.3% to $2.67 today while SPY was down 0.6%, so roughly 8.7 points look stock-specific. No news in the last 5 days explains the drop: headlines are bullish (FY2027 revenue guidance of $45-55M, Texas Instruments agreement, SeekingAlpha \"plenty of cash\" piece), and the $150M offering priced at $3.00 on Dec 16 remains the main overhang. The stock is down about 33% over 5 days but still up about 164% over one month, so this looks like continued unwinding of the run-up after the Dec 8 short-seller report. Data caveat: the prior-close baseline is inconsistent across sources (last logged close $3.02 on Dec 21 vs. an implied ~$2.95 from the -9.32% change), so the exact move size is approximate."
     }
   ],
   "TGEN": [
@@ -1513,6 +1552,19 @@
       "sentiment": "Mixed",
       "priority": "low",
       "summary": "TGEN (Tecogen) closed at $2.14, up 2.88% today, while SPY rose 0.5%, so the stock-specific move is about +2.4%, well below the 5% alert threshold. The stock is up 18.9% over five days and 21.6% over one month, recovering from the early-December slide. The main driver remains the Dec 15 Opus Bloom Capital partnership (up to $150M for AI data-center capacity), which sparked the Dec 16 rally; the stock still trades below the $3.50-$5.00 analyst targets set after the Nov 28 fair value cut to $6.17."
+    },
+    {
+      "date": "2026-12-22",
+      "price": {
+        "ticker": "TGEN",
+        "price": 1.9,
+        "change_1d_pct": -8.85,
+        "change_5d_pct": 14.76,
+        "change_1m_pct": 8.24
+      },
+      "sentiment": "Mixed",
+      "priority": "high",
+      "summary": "TGEN (Tecogen) fell 8.85% to $1.90 today while SPY dipped 0.59%, so roughly 8 points of the drop are stock-specific. No company news or analyst action explains it: the only item from today is a Yahoo product piece (\"3 Things to Know About Tecogen's Q3\") on a retrofit dual-power package, and no earnings are scheduled in the next 45 days. The move looks like a giveback after a strong run (+14.8% over 5 days, +8.2% over 1 month) that followed the Dec 15 Opus Bloom Capital partnership (up to $150M for AI data-center capacity); the stock still trades below the $3.50-$5.00 analyst targets set after the Nov 28 fair value cut to $6.17."
     }
   ],
   "ETH-USD": [
@@ -1892,6 +1944,19 @@
       "sentiment": "Bearish",
       "priority": "high",
       "summary": "ETH-USD fell 4.96% to $1,463.80 today while SPY rose 0.5%, but BTC-USD also fell 3.9% to about $44,595, so the drop is mostly a crypto-wide selloff (ETH underperformed BTC by about 1 point). Today's headlines show Bitcoin slipping below $46k after $900M in weekly ETF outflows, though Ether ETFs ended an 11-week outflow streak, and Ethereum plans to suspend a security penalty over quantum-attack concerns (no summary available). The one-month trend remains weak at -13%, with ETH well below its early-December levels, though it is up 7.7% over five days after the Dec 17 rebound."
+    },
+    {
+      "date": "2026-12-22",
+      "price": {
+        "ticker": "ETH-USD",
+        "price": 1466.88,
+        "change_1d_pct": -1.27,
+        "change_5d_pct": 2.2,
+        "change_1m_pct": -14.77
+      },
+      "sentiment": "Bearish",
+      "priority": "medium",
+      "summary": "ETH-USD is at $1,466.88, down 1.27% today while SPY fell 0.6%, so the move is mostly market-wide risk-off and not stock-specific. It is up 2.2% over five days but down 14.8% over one month, and it remains well below early-December levels. Ether has bounced off its Dec 8 low area (~$1,433) since the Dec 17 rebound, but the monthly trend is still weak."
     }
   ],
   "MSFT": [
@@ -2271,6 +2336,19 @@
       "sentiment": "Mixed",
       "priority": "medium",
       "summary": "MSFT closed at $458.94, up 1.5% today versus SPY's +0.5%, so about one point of the move is stock-specific and the rest is market-wide. The stock is up 7.2% over five days but still down 6.8% over one month, against SPY's +1.5%, so the month-long underperformance (about 8 points) persists. Recent company headlines remain negative, including a report that Copilot had its slowest seat growth yet (about 38M paid seats at end-September), which weighs on the AI-payback story, while a JPMorgan focus-list add calls the AI-fear selloff overdone."
+    },
+    {
+      "date": "2026-12-22",
+      "price": {
+        "ticker": "MSFT",
+        "price": 458.19,
+        "change_1d_pct": -0.12,
+        "change_5d_pct": 8.5,
+        "change_1m_pct": -6.97
+      },
+      "sentiment": "Mixed",
+      "priority": "medium",
+      "summary": "MSFT closed at $458.19, down 0.12% today versus SPY's -0.59%, so the move is in line with the market and not stock-specific. The stock is up 8.5% over five days but still down 7.0% over one month while SPY is up 1.0%, so it has underperformed by about 8 points over the month. Today's news is mostly indirect: a House-passed chip bill targeting GPU rentals to China hit IREN 10%, and IREN's largest renters are Microsoft and Nvidia, a selloff by association."
     }
   ]
 }
